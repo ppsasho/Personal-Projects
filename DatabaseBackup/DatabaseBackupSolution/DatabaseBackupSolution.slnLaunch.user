@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BackupServer.API\\BackupServer.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BackupAgent.Worker\\BackupAgent.Worker.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
